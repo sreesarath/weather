@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.body{
+   background: url(dark-image.jpg);
+   background-repeat: no-repeat;
+    background-size: 200rch;
+    
+    background-color: black;
+    
+}
+.body.dark-mode {
+    background: url("sec-img.jpg") no-repeat center center fixed;
+    background-size: cover;
+    
+}
+#nav{
+    margin-top:50px;
+}
+#name{
+    font-family: Bebas Neue;
+    font-weight: 600;
+    font-size: 35px;
+}
+.butn{
+  border-radius: 10%;
+  width: 130px;
+  background-color: white;
+  color: green;
+    border-color: green;
+}
+.butn:hover{
+    background-color: green;
+    color: white;
+    
+}
+#weather-card{
+    display: none;
+    backdrop-filter:blur(22px)saturate(168%) ;
+    -webkit-backdrop-filter: blur(22px) saturate(168%);
+     background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      max-width: 360px;
+      margin-left: 39%;
+      padding: 2rem 2.5rem;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      text-align: center;
+      color: #fff;
+      user-select: none;
+      transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+}
+.clock{
+    
+  position: fixed;
+  top: 180px;
+  right: 20px;
+  width: 280px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-size: 2rem;
+  color: #45699a;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, color 0.3s ease;
+
+}
